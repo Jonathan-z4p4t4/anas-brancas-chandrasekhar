@@ -20,20 +20,20 @@ todas as figuras do artigo.
 
 Os códigos devem ser executados na seguinte ordem:
 
-1. **`01_gerar_EoS_Chandrasekhar.m`**
+1. **`gerar_EoS_Chandrasekhar.m`**
    Gera a equação de estado de Chandrasekhar e salva a tabela `eos_table.mat`.
    Também produz a Figura 1 (EoS: pressão vs. densidade).
 
-2. **`02_sequencia_estrelas.m`**
+2. **`sequencia_estrelas.m`**
    Lê `eos_table.mat`, resolve as equações de estrutura estelar via Runge–Kutta de
    4ª ordem para uma família de densidades centrais e salva a tabela
    `sequencia_estrelas.mat` com as colunas [Massa (M_sun), Raio (km), Densidade central (g/cm^3)].
 
-3. **`03_figura_massa_raio.m`**
+3. **`figura_massa_raio.m`**
    Lê `sequencia_estrelas.mat` e gera a Figura 2 (relação massa–raio),
    comparando com dados observacionais.
 
-4. **`04_figura_massa_densidade_central.m`**
+4. **`figura_massa_densidade_central.m`**
    Lê `sequencia_estrelas.mat` e gera a Figura 3 (massa vs. densidade central).
 
 ## Parâmetros numéricos
