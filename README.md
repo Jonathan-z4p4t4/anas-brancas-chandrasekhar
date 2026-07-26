@@ -57,6 +57,9 @@ Os dados observacionais de massa e raio foram compilados de:
 Este projeto está licenciado sob a Licença MIT.
 
 ## Como citar
+Se você utilizar estes códigos, por favor cite o artigo e o repositório:
 
+Zapata Campos, J. J. (2026). Estrutura e estabilidade de anãs brancas no regime
+newtoniano [Código MATLAB]. Zenodo. https://doi.org/10.5281/zenodo.21587376
 Se você utilizar estes códigos, por favor cite o artigo e o repositório
 (DOI do Zenodo será adicionado após o arquivamento).
